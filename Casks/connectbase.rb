@@ -6,11 +6,17 @@ cask "connectbase" do
   sha256 arm:   "374d531ca619dab8f6d4bee27dfe7306b33098d4719e000edea9511d0484cb83",
          intel: "8108154eee70d369723d69d28b4d4540dff5ca1bf91833978743a1c05a5f208b"
 
-  url "https://objectstorage.ap-chuncheon-1.oraclecloud.com/n/axryec8zhjr9/b/connect-base-public-sdk/o/desktop/ConnectBase-#{version}-#{arch}.dmg",
-      verified: "objectstorage.ap-chuncheon-1.oraclecloud.com/n/axryec8zhjr9/b/connect-base-public-sdk/"
+  url "https://objectstorage.ap-chuncheon-1.oraclecloud.com/n/axryec8zhjr9/b/connect-base-public-sdk/o/desktop/ConnectBase-#{version}-#{arch}.dmg"
   name "ConnectBase"
   desc "ConnectBase 콘솔과 팀 채널 알림"
   homepage "https://connectbase.world/download"
+
+  livecheck do
+    url "https://objectstorage.ap-chuncheon-1.oraclecloud.com/n/axryec8zhjr9/b/connect-base-public-sdk/o/desktop/latest.json"
+    strategy :json do |json|
+      json["version"]
+    end
+  end
 
   depends_on macos: ">= :big_sur"
 
