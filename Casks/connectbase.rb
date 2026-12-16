@@ -2,9 +2,9 @@
 cask "connectbase" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.1"
-  sha256 arm:   "5966990f6b700273c6fd01c73ce1fbd3cdafbc2fe30e8c18d59af87d4708870c",
-         intel: "81a0fb6d7e04a65ee17019c2d7c2914a94293953f46290075379f3eda98bda4d"
+  version "0.2.4"
+  sha256 arm:   "d9a9339aa2a8109a3b2d4aaa44f8075da8135484958067941c02d91a7feb159c",
+         intel: "c761fabbeca9434fc0d0ffb95a44fe95d8dbd6530c0251024556864b3f91cc50"
 
   url "https://objectstorage.ap-chuncheon-1.oraclecloud.com/n/axryec8zhjr9/b/connect-base-public-sdk/o/desktop/ConnectBase-#{version}-#{arch}.dmg"
   name "ConnectBase"
